@@ -1,0 +1,49 @@
+{
+  "98e14ada-2498-487d-88c9-148b436e5f09": [
+    "Excavación masiva",
+    "Perfilado",
+    "Relleno controlado masivo",
+    "Replanteo topográfico de acceso",
+    "Replanteo topográfico de trazo",
+    "Liberación topográfica",
+    "Excavación puntual con equipo",
+    "Relleno no controlado",
+    "Replanteo topográfico en Subestación",
+    "Construcción de acceso",
+    "Flechado, amarre y engrapado",
+    "Prearmado",
+    "Selección de elementos"
+  ],
+  "ad26e365-bd20-4cb6-970d-220d06e38d4a": [],
+  "bd8d569e-697d-4fcb-82ab-75bfbdece2cf": [
+    "Montaje de tableros",
+    "Instalación de luminaria"
+  ],
+  "c382a817-3679-4084-bc8c-29eb51f6bb9c": [
+    "Instalación de amortiguadores",
+    "Tendido de OPGW",
+    "Instalación de poleas con winche",
+    "Desbroce con equipo",
+    "Instalación de malla a tierra",
+    "Instalación de cable de tierra p/contrapeso",
+    "Instalación de cajas de empalme",
+    "Transporte de estructuras",
+    "Tendido de barras",
+    "Torque",
+    "Izaje de estructuras",
+    "Instalación de poleas manual",
+    "Riega de cordina",
+    "Tendido de cable de guarda",
+    "Instalación de señalética",
+    "Soldadura exotérmica",
+    "Tendido de conductor"
+  ],
+  "c7f167c8-59a2-4aa2-8fee-dfb9ecd68d44": [
+    "Cableado y conexionado MD",
+    "Cableado y conexionado BT"
+  ],
+  "ee0b8ec2-a155-4ce2-83dc-ef30c941e1cf": [
+    "Instalación de tomacorriente, interruptor",
+    "Instalación de tubería PVC bancoducto"
+  ]
+} 
